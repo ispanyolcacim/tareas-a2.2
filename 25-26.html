@@ -70,6 +70,7 @@ button,select{font:inherit}
 .feedback{font-size:15px;line-height:1.75}.explanation h4{font-size:15px;margin:18px 0 4px;color:var(--dark)}.explanation h4:first-child{margin-top:0}.explanation p{margin:5px 0 13px}.option-analysis{display:grid;gap:8px;margin-top:8px}.option-analysis>div{padding:11px 13px;border:1px solid #ddd;border-radius:10px;background:#fff}.option-analysis .analysis-correct{background:#eef8ee;border-color:#a8cbb0}.option-analysis .analysis-wrong{background:#fff9f8;border-color:#eacac7}.option-analysis p{margin:4px 0 0}.sentence{font-size:clamp(19px,3.5vw,30px);line-height:1.55}.choice{font-size:18px}.answerline{font-size:15px} @media(max-width:650px){.feedback{margin:0 9px 12px;padding:11px;font-size:14px}.explanation{padding:10px}}</style>
 <script src="student-roster.js" defer></script>
 <link rel="stylesheet" href="a22-theme.css?v=20261103-vivid">
+<style>#topFinishBtn.theme-finish.theme-finish{display:inline-flex;align-items:center;justify-content:center;visibility:visible;opacity:1;border:2px solid #b74328;background:#fff0e8;color:#92321f;padding:10px 18px;font-size:14px;font-weight:900;white-space:nowrap;border-radius:12px;box-shadow:0 2px 8px #b743281a}#topFinishBtn.theme-finish.theme-finish:hover{background:#ffe0d0}body:has(#sc-result.active) #topFinishBtn,body:has(#sc-confirm.active) #topFinishBtn{display:none}@media(max-width:480px){#topFinishBtn.theme-finish.theme-finish{padding:9px 12px;font-size:13px}}</style>
 </head>
 <body>
 
@@ -79,7 +80,7 @@ button,select{font:inherit}
   <div class="header-sub">60 soru · 100 puan · @ispanyolcacim · Profe Hazel</div>
   <div class="top-actions">
     <button class="topbtn" onclick="openReminder()">🧠 Hızlı Hatırlatma</button>
-    <button class="topbtn" onclick="goFinish()">📡 Ödevi Teslim Et</button>
+    <button type="button" class="topbtn theme-finish" id="topFinishBtn" onclick="goFinish()">🏁 Ödevi Bitir</button>
   </div>
 </div>
 

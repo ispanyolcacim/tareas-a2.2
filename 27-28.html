@@ -69,6 +69,13 @@ button,input,select{font:inherit}
 
 <link rel="stylesheet" href="weekly-reminders.css?v=20261112">
 <script src="weekly-reminders.js?v=20261112" defer></script>
+<style>
+.top-finish-actions{display:none;justify-content:center;margin:12px auto 0}
+body:has(#sc-game.active) .top-finish-actions{display:flex}
+body #topFinishBtn.theme-finish.theme-finish{display:inline-flex;align-items:center;justify-content:center;visibility:visible;opacity:1;border:2px solid #b74328;background:#fff0e8;color:#92321f;padding:10px 18px;font-size:14px;font-weight:900;white-space:nowrap;border-radius:12px;box-shadow:0 2px 8px #b743281a;cursor:pointer}
+body #topFinishBtn.theme-finish.theme-finish:hover{background:#ffe0d0}
+@media(max-width:480px){body #topFinishBtn.theme-finish.theme-finish{padding:9px 12px;font-size:13px}}
+</style>
 </head>
 <body>
 
@@ -81,6 +88,7 @@ button,input,select{font:inherit}
   <div class="htag">7. Hafta Ödevi &nbsp;|&nbsp; A2.2 (27-28. Ders) &nbsp;|&nbsp; 1. Kısım</div>
   <h1>🇪🇸 A2.2 – H7 27-28. Ders · 1. Kısım</h1>
   <div class="header-sub">Condicional Simple · 5 Bölüm · 70 Soru · 100 Puan · @ispanyolcacim · Profe Hazel</div>
+  <div class="top-finish-actions"><button type="button" class="theme-finish" id="topFinishBtn" onclick="openConfirm()">🏁 Ödevi Bitir</button></div>
 </div>
 
 <section class="screen active" id="sc-start">
@@ -121,7 +129,7 @@ button,input,select{font:inherit}
       <div class="stats">
         <span class="chip coin">⭐ <span id="scoreTextTop">0</span> / 100 puan</span>
         <span class="chip badgechip">✅ <span id="answeredText">0</span> / 70 tamamlandı</span>
-        <button class="btn bg bs theme-finish" type="button" onclick="openConfirm()">🏁 Bitir</button>
+        
       </div>
     </div>
 

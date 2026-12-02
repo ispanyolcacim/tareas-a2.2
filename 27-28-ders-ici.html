@@ -113,6 +113,9 @@ body header.classroom-header--standalone{max-width:1100px!important;margin:36px 
  #classroom-homework .classroom-homework-footer{display:none!important}
 }
 </style>
+<style id="recap-style">
+.rec-tabs{display:flex;gap:6px;border-bottom:1px solid #efd5c8;margin:0 0 18px;overflow:auto}.rec-tab{flex:1;border:0;border-bottom:3px solid transparent;padding:13px 10px;color:#70584d;background:transparent;font:800 14px/1.45 'Nunito Sans',system-ui,sans-serif;cursor:pointer;text-align:center;white-space:nowrap}.rec-tab.selected{color:#b74328;border-color:#b74328}.rec-tab small{opacity:.65;margin-right:5px}.rec-card{color:#342a25}.rec-head,.rec-bonus-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.rec-head h2{font:900 clamp(24px,4vw,32px)/1.25 Nunito,system-ui,sans-serif;margin:0}.rec-kicker{font-size:11px;letter-spacing:1.3px;font-weight:900;color:#b74328;margin:0 0 6px}.rec-pill{background:#fff0e8;color:#92321f;font-size:12px;font-weight:800;padding:7px 12px;border-radius:20px}.rec-mnemonic{text-align:center;margin:20px 0 16px;background:#fff6f0;border:1px solid #efd5c8;border-radius:16px;padding:16px}.rec-letters{display:flex;gap:8px;justify-content:center}.rec-letters>span{display:grid;place-items:center;border-radius:10px;width:44px;height:44px;background:#b74328;color:#fff;font:900 28px/1 Nunito,system-ui,sans-serif}.rec-mnemonic p{font-size:18px;font-weight:700;margin:12px 0 0}.rec-mnemonic b{color:#b74328}.rec-rows{border:1px solid #efd5c8;border-radius:14px;overflow:hidden}.rec-row{display:grid;grid-template-columns:minmax(130px,29%) minmax(0,1fr);gap:12px;align-items:start;padding:12px 14px;border-bottom:1px solid #efd5c8;background:#fff}.rec-row:last-child{border-bottom:0}.rec-key{display:flex;align-items:center;gap:9px;font-size:14px;line-height:1.4}.rec-key>span{display:grid;place-items:center;width:29px;height:29px;flex:none;color:#b74328;background:#ffe6d9;border-radius:8px;font-weight:900}.rec-example{min-width:0}.rec-example summary{display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none;font-size:17px;line-height:1.55;cursor:pointer}.rec-example summary::-webkit-details-marker{display:none}.rec-example b{color:#b74328;font-weight:900}.rec-example .rec-subj{color:#6846a2}.rec-lock{font-size:14px;flex:none}.rec-example[open] .rec-lock{font-size:0}.rec-example[open] .rec-lock:after{content:'🔓';font-size:14px}.rec-translation{color:#92321f;background:#fff6f0;border-radius:8px;padding:7px 10px;margin:7px 0 0;font-size:14px;font-weight:700}.rec-bonus{margin-top:20px;background:#fff9ee;border:1px solid #eddbba;border-radius:16px;padding:14px}.rec-bonus h3{font:900 20px/1.3 Nunito,system-ui,sans-serif;margin:0 0 10px;color:#785623}.rec-letters.mini>span{width:32px;height:32px;font-size:20px;background:#946b2c}.rec-bonus .rec-key>span{background:#f9edcf;color:#785623}.rec-bottom{display:flex;justify-content:flex-end;margin-top:20px}.rec-tab:focus-visible,.rec-example summary:focus-visible{outline:2px solid #b74328;outline-offset:3px}@media(max-width:600px){.rec-row{grid-template-columns:1fr;gap:6px;padding:10px 12px}.rec-example summary{font-size:16px}.rec-tab{font-size:12px;padding:10px 7px}.rec-mnemonic p{font-size:16px}.rec-letters>span{width:38px;height:38px;font-size:24px}.rec-bottom .btn{width:100%}}@media print{.rec-tabs,.rec-bottom,.rec-lock{display:none!important}.rec-row{break-inside:avoid}.rec-card{box-shadow:none!important}}
+</style>
 </head>
 <body>
 
@@ -122,7 +125,11 @@ body header.classroom-header--standalone{max-width:1100px!important;margin:36px 
 
 <div id="classroom-homework-dock" class="classroom-homework-dock"><button type="button" id="classroom-homework-button" class="classroom-homework-button" style="--classroom-hw-accent:#b74328;--classroom-hw-soft:#fff0e8" aria-haspopup="dialog" aria-controls="classroom-homework" aria-expanded="false">📚 27–28. Ders Ödevleri</button></div>
 
-<section class="screen active" id="start">
+<nav class="rec-tabs" aria-label="Ders sayfaları"><button type="button" id="recTab" class="rec-tab selected" aria-current="page" onclick="show('reminder')"><small>01</small> HTİNÖ + GT · Hatırlayalım</button><button type="button" id="challengeTab" class="rec-tab" onclick="openChallenge()"><small>02</small> Condicional Challenge</button></nav>
+
+<section class="screen active" id="reminder"><div class="card rec-card"><div class="rec-head"><div><p class="rec-kicker">01 · REPASEMOS</p><h2>El Condicional Simple</h2></div><span class="rec-pill">5 temel kullanım + 2 bonus</span></div><div class="rec-mnemonic"><div class="rec-letters"><span>H</span><span>T</span><span>İ</span><span>N</span><span>Ö</span></div><p><b>H</b>ayal <b>T</b>avsiye <b>İ</b>sterken <b>N</b>azikçe <b>Ö</b>nerdi.</p></div><div class="rec-rows"><div class="rec-row"><div class="rec-key"><span>H</span><strong>Hayal / varsayım</strong></div><details class="rec-example"><summary><span lang="es">Si <b class='rec-subj'>tuviera</b> dinero, <b>compraría</b> una casa.</span><span class="rec-lock" aria-hidden="true">🔒</span></summary><div class="rec-translation">Param olsa bir ev alırdım.</div></details></div><div class="rec-row"><div class="rec-key"><span>T</span><strong>Tavsiye</strong></div><details class="rec-example"><summary><span lang="es">Yo en tu lugar <b>descansaría</b> más.</span><span class="rec-lock" aria-hidden="true">🔒</span></summary><div class="rec-translation">Senin yerinde olsam daha çok dinlenirdim.</div></details></div><div class="rec-row"><div class="rec-key"><span>İ</span><strong>İstek / arzu</strong></div><details class="rec-example"><summary><span lang="es">Me <b>gustaría</b> vivir cerca del mar.</span><span class="rec-lock" aria-hidden="true">🔒</span></summary><div class="rec-translation">Denize yakın yaşamak isterdim.</div></details></div><div class="rec-row"><div class="rec-key"><span>N</span><strong>Nazik rica</strong></div><details class="rec-example"><summary><span lang="es">¿<b>Podrías</b> cerrar la puerta?</span><span class="rec-lock" aria-hidden="true">🔒</span></summary><div class="rec-translation">Kapıyı kapatabilir misin?</div></details></div><div class="rec-row"><div class="rec-key"><span>Ö</span><strong>Öneri</strong></div><details class="rec-example"><summary><span lang="es"><b>Podríamos</b> cenar juntos.</span><span class="rec-lock" aria-hidden="true">🔒</span></summary><div class="rec-translation">Birlikte akşam yemeği yiyebiliriz.</div></details></div></div><div class="rec-bonus"><div class="rec-bonus-head"><div><p class="rec-kicker">🎁 +2 BONUS</p><h3>GT · Geçmişi Tahmin et!</h3></div><span class="rec-letters mini"><span>G</span><span>T</span></span></div><div class="rec-rows"><div class="rec-row"><div class="rec-key"><span>G</span><strong>Geçmişin geleceği</strong></div><details class="rec-example"><summary><span lang="es">Dijo que <b>vendría</b> al día siguiente.</span><span class="rec-lock" aria-hidden="true">🔒</span></summary><div class="rec-translation">Ertesi gün geleceğini söyledi.</div></details></div><div class="rec-row"><div class="rec-key"><span>T</span><strong>Geçmiş hakkında tahmin / belirsizlik</strong></div><details class="rec-example"><summary><span lang="es"><b>Serían</b> las diez cuando llegó.</span><span class="rec-lock" aria-hidden="true">🔒</span></summary><div class="rec-translation">Geldiğinde saat herhalde on civarıydı.</div></details></div></div></div><div class="rec-bottom"><button type="button" class="btn primary" onclick="openChallenge()">Condicional Challenge →</button></div></div></section>
+
+<section class="screen" id="start">
 <div class="card start center">
 <div style="font-size:58px">🎯</div>
 <h2>Condicional Challenge</h2>
@@ -207,11 +214,20 @@ let section=1;
 let index=0;
 let opened=false;
 
+let challengeScreen='start';
 function show(id){
 document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
 document.getElementById(id).classList.add('active');
+if(id!=='reminder')challengeScreen=id;
+const isReminder=id==='reminder';
+for(const [button,on] of [[document.getElementById('recTab'),isReminder],[document.getElementById('challengeTab'),!isReminder]]){
+button.classList.toggle('selected',on);
+if(on)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
+}
 window.scrollTo(0,0);
 }
+function openChallenge(){show(challengeScreen)}
+
 
 function startSection1(){
 section=1; index=0; opened=false; show('activity'); render();
